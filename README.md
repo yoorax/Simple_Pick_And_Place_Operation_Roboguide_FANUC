@@ -9,15 +9,16 @@ The project simulates an industrial automation cell where a heavy-duty **Fanuc R
  
 ---
 
-### Cell Layout
-| Isometric View | Program view |
-| <img width="1038" height="630" alt="image" src="https://github.com/user-attachments/assets/ca5e8331-c9d0-40b7-a583-54bd562e397c" />
-| <img width="1020" height="653" alt="image" src="https://github.com/user-attachments/assets/3e758d9f-d419-412d-afad-21c47dbe5667" />
-|
-| | |
+## Cell Layout
+
+### Isometric View 
+<img width="1038" height="630" alt="image" src="https://github.com/user-attachments/assets/ca5e8331-c9d0-40b7-a583-54bd562e397c" />
+### Program view
+<img width="1020" height="653" alt="image" src="https://github.com/user-attachments/assets/3e758d9f-d419-412d-afad-21c47dbe5667" />
+
 ---
 
-## Simulation Demo & Visuals
+## Simulation Demo 
 
 https://github.com/user-attachments/assets/e64d71e4-e6a2-4c29-be25-5b5c15f1b212
 
