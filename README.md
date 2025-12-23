@@ -5,14 +5,14 @@
 ## Project Overview
 This repository contains a **Fanuc Roboguide** simulation project demonstrating a **Simple Pick and Place Operation**.
 
-The project simulates an industrial automation cell where a heavy-duty **Fanuc R-2000iC/165F** robot transfers parts (boxes) from a conveyor belt onto a stationary pallet. This simulation was designed to practice TCP setup, frame creation, pick and drop operations and efficient/flexibale motion programming (recording position of the robot as point targets).
- 
+The project simulates an industrial automation cell where a heavy-duty **Fanuc R-2000iC/165F** robot transfers workpieces (boxes) from a conveyor belt onto a stationary pallet. This simulation was developed to master Tool Center Point (TCP) setup, User Frame calibration, and the execution of precise pick-and-drop sequences. A key focus was placed on developing efficient and flexible motion programming by recording optimized robot targets to ensure smooth path execution.
 ---
 
 ## Cell Layout
 
 ### Isometric View 
 <img width="1038" height="630" alt="image" src="https://github.com/user-attachments/assets/ca5e8331-c9d0-40b7-a583-54bd562e397c" />
+
 ### Program view
 <img width="1020" height="653" alt="image" src="https://github.com/user-attachments/assets/3e758d9f-d419-412d-afad-21c47dbe5667" />
 
